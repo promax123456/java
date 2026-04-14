@@ -1,0 +1,112 @@
+*{
+    box-sizing:border-box;
+}
+body {
+    background-image: url("images/background.gif");
+    color: #221811;
+    font-family: Verdana, Arial, sans-serif;
+}
+
+header {
+    background-color: #D2B48C;
+    /*text-align: center;*/
+    height: 150px;
+    background-image: url(images/javajamlogo.jpg);
+    background-repeat: no-repeat;
+}
+
+
+#heroroad{
+    background-image:url(images/heromugs.jpg);
+    background-size: 100% 100%/*eidth,height*/;
+    height : 250px;
+
+}
+#heromugs{
+    background-size: 100 100;height:250px;
+}
+
+#heroguitar{
+    background-image: url("images/heroguitar.jpg");background-size: 100 100;height: 250 px;
+}
+
+
+h1{
+    padding-top: 45px;
+    padding-left: 220px;
+    font-size: 3em;
+    /*line-height: 200%; Line spacing 200% is double spacing*/
+}
+
+h4{
+    background-color: #D2B48C;
+    font-size: 1.2em;
+    padding-left: .5em;
+    padding-bottom: .25em;
+}
+
+nav{
+    font-size:1.5em ;
+    padding-top: 10px;
+    text-align: center;
+    font-weight: bold;;
+    font-size: 1.5em;
+    width: 200px;
+    float: left;/*to float element on theleft side of the container*/
+}
+
+nav a{
+    text-decoration: none;/*Remove underline in hyperlink*/
+}
+nav a:link{
+color:#FEF6C2
+}nav a:visited{
+    color: #d2b48c;
+}
+nav a:hover{
+    color: #cc9933
+}
+nav ul{list-style-type: none ;/*remove buliet marker*/
+    padding-left: 0;
+}
+main{
+    padding: 0em 0em 2em 0em;
+    margin-left: 200px;
+    background-color: #FEF6C2;
+}
+
+main h2{padding-left: 3em ;padding-right: 2em;}
+
+main h3{padding-left: 3em;padding-right: 2em;}
+main h2 ,main h3 ,main h4 ,main p ,main div, main ul ,main dl
+footer{
+    background-color: #D2B48C;
+    font-size: .60em;
+    font-style: italic;
+    text-align: center;
+    padding-bottom: 10px;
+    border-top: 2px solid #221811;
+}
+
+#wrapper {
+    background-color: #000000;
+    min-width: 900px; /*Configure a minumum width for an element*/
+    max-width: 1280px;/*Configure a maximum width for an element*/
+    margin-left: 10%; /*Configure the space in the left margin of an element*/
+    margin-right: 10%; /*Configure the space in the right margin of an element*/
+    box-shadow: 3px 3px 3px 3px #333333;
+}
+
+.details{/*Use for class select, start with . then class name*/
+    padding-left: 20%;
+    padding-right: 20%;
+}
+
+img{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+table {width: 90%
+;margin-left: auto ;margin-right: auto;border-spacing:0 ;background-color:#ffffcc;}
+td,th{padding: 10px;}
+tr :nth-of-type(odd){background-color: #D2B48e;}
